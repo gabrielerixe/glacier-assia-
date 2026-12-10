@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6e5">
+  <meta name="description" content="GLACIER ASSIA, une pause glacée et gourmande à Abidjan. Découvrez nos parfums, nos desserts glacés et nos offres pour vos événements.">
+  <title>GLACIER ASSIA — Une pause fraîche, un bonheur glacé</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement__sparkle" aria-hidden="true">✳</span>
+    Une petite douceur ensoleillée vous attend à Abidjan
+    <span class="announcement__sparkle" aria-hidden="true">✳</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="GLACIER ASSIA, accueil">
+      <span class="brand__mark" aria-hidden="true">A</span>
+      <span class="brand__name">GLACIER <b>ASSIA</b><small>DOUCEURS GIVRÉES</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <a href="#glaces">Nos glaces</a>
+      <a href="#histoire">Notre histoire</a>
+      <a href="#evenements">Événements</a>
+      <a href="#contact">Nous trouver</a>
+      <a class="button button--small button--pink nav-cta" href="#glaces">Voir la carte <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> LE BONHEUR A UN PETIT GOÛT DE FRAIS</p>
+        <h1>Une pause fraîche,<br>un bonheur <em>glacé.</em></h1>
+        <p class="hero__intro">Des parfums qui mettent de bonne humeur, des sourires à partager et juste ce qu’il faut de gourmandise.</p>
+        <div class="hero__actions">
+          <a class="button button--pink" href="#glaces">Découvrir nos douceurs <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#histoire"><span class="play-icon" aria-hidden="true">▶</span> Notre histoire</a>
+        </div>
+        <div class="hero__note">
+          <span class="mini-avatars" aria-hidden="true"><i>A</i><i>♡</i><i>✳</i></span>
+          <span>Un petit plaisir, <b>un grand sourire.</b></span>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="hero__photo-wrap">
+          <img class="hero__photo" src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Coupe de glace colorée garnie de fruits et de gourmandises" fetchpriority="high">
+          <div class="hero-sticker"><span>FAIT AVEC</span><strong>♡</strong><span>AMOUR</span></div>
+        </div>
+        <div class="floating-note"><span aria-hidden="true">🍓</span><span>Une envie<br><b>de fraîcheur ?</b></span></div>
+        <span class="hero-doodle hero-doodle--one" aria-hidden="true">✳</span>
+        <span class="hero-doodle hero-doodle--two" aria-hidden="true">〰</span>
+      </div>
+      <div class="hero__bottom">
+        <span>UN PETIT PLAISIR À CHAQUE CUILLÈRE</span>
+        <a href="#glaces" aria-label="Faire défiler vers nos glaces">↓</a>
+        <span>ABIDJAN, CÔTE D’IVOIRE</span>
+      </div>
+    </section>
+
+    <section class="favorites section-pad" id="glaces">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow__dot"></span> LA CARTE DES PETITS BONHEURS</p>
+          <h2>À chacun son <em>parfum.</em></h2>
+        </div>
+        <p>Un cornet à emporter, une coupe à savourer…<br>Choisissez votre moment préféré.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer les produits par catégorie">
+        <button class="filter-chip is-active" type="button" data-filter="tout" aria-pressed="true">Tout goûter <span>06</span></button>
+        <button class="filter-chip" type="button" data-filter="glaces" aria-pressed="false">Glaces</button>
+        <button class="filter-chip" type="button" data-filter="gourmandises" aria-pressed="false">Gourmandises</button>
+        <button class="filter-chip" type="button" data-filter="boissons" aria-pressed="false">Boissons</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card" data-category="glaces">
+          <div class="product-card__image product-card__image--pink">
+            <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Glace à la fraise sur un cornet croustillant" loading="lazy">
+            <span class="product-tag">LE GRAND CLASSIQUE</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Fraise câline</h3><span class="product-card__icon" aria-hidden="true">♡</span></div><p>La douceur fruitée qui fait fondre tout le monde.</p><div class="product-card__meta"><span>Parfum à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+        <article class="product-card" data-category="glaces">
+          <div class="product-card__image product-card__image--mint">
+            <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Glace crémeuse au chocolat dans un cornet" loading="lazy">
+            <span class="product-tag">CHOCOLATÉE À SOUHAIT</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Choco doudou</h3><span class="product-card__icon" aria-hidden="true">✳</span></div><p>Une pause généreuse pour les amoureux du cacao.</p><div class="product-card__meta"><span>Parfum à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+        <article class="product-card" data-category="gourmandises">
+          <div class="product-card__image product-card__image--yellow">
+            <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Coupe de glace généreuse garnie de chocolat" loading="lazy">
+            <span class="product-tag">À PARTAGER… OU PAS</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Coupe sourire</h3><span class="product-card__icon" aria-hidden="true">♡</span></div><p>Une jolie coupe à composer selon vos envies.</p><div class="product-card__meta"><span>Composition à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+        <article class="product-card" data-category="boissons">
+          <div class="product-card__image product-card__image--lavender">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Milk-shake frais servi dans un grand verre" loading="lazy">
+            <span class="product-tag">FRAIS, FRAIS, FRAIS</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Milk-shake câlin</h3><span class="product-card__icon" aria-hidden="true">✳</span></div><p>Un grand verre tout doux pour se rafraîchir.</p><div class="product-card__meta"><span>Parfum à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+        <article class="product-card" data-category="glaces">
+          <div class="product-card__image product-card__image--blue">
+            <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Glaces artisanales aux couleurs gourmandes" loading="lazy">
+            <span class="product-tag">DOUCEUR FRUITÉE</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Nuage vanillé</h3><span class="product-card__icon" aria-hidden="true">♡</span></div><p>Une douceur toute simple, à savourer lentement.</p><div class="product-card__meta"><span>Parfum à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+        <article class="product-card" data-category="gourmandises">
+          <div class="product-card__image product-card__image--peach">
+            <img src="https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Dessert glacé décoré de fruits frais" loading="lazy">
+            <span class="product-tag">LE GOÛTER EN FÊTE</span>
+          </div>
+          <div class="product-card__body"><div class="product-card__title"><h3>Pause enchantée</h3><span class="product-card__icon" aria-hidden="true">✳</span></div><p>Un dessert glacé pour prolonger les bons moments.</p><div class="product-card__meta"><span>Composition à confirmer</span><span class="price">Prix à confirmer</span></div></div>
+        </article>
+      </div>
+      <p class="menu-disclaimer">Carte illustrative : parfums, compositions, allergènes et tarifs en FCFA à confirmer avec GLACIER ASSIA avant publication.</p>
+      <div class="center-action"><a class="button button--outline" href="#contact">Demander la carte complète <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="story section-pad" id="histoire">
+      <div class="story__image">
+        <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Glaces colorées prêtes à être dégustées" loading="lazy">
+        <div class="story-stamp"><span>UN PEU DE</span><b>♡</b><span>DANS CHAQUE BOULE</span></div>
+      </div>
+      <div class="story__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> UNE HISTOIRE DE DOUCEUR</p>
+        <h2>La bonne humeur<br>se sert <em>bien fraîche.</em></h2>
+        <p>GLACIER ASSIA, c’est une invitation à ralentir, à se faire plaisir et à partager un bon moment. Une adresse à Abidjan où chaque envie mérite sa petite pause glacée.</p>
+        <p class="story__note">L’histoire d’Assia, les ingrédients et le savoir-faire de la maison seront racontés ici avec vos mots.</p>
+        <a class="text-link text-link--pink" href="#contact">Passer nous voir <span aria-hidden="true">↗</span></a>
+        <div class="story__scribble" aria-hidden="true">✳</div>
+      </div>
+    </section>
+
+    <section class="promo">
+      <div class="promo__decor" aria-hidden="true">✳</div>
+      <div class="promo__inner">
+        <span class="promo__label">UNE OCCASION À CÉLÉBRER ?</span>
+        <h2>Les beaux moments<br>ont meilleur goût <em>ensemble.</em></h2>
+        <p>Anniversaire, fête ou envie de faire plaisir : imaginons une pause glacée à votre image.</p>
+        <a class="button button--cream" href="#evenements">Parlons de votre fête <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="promo__illustration" aria-hidden="true"><span>🍦</span><span>♡</span><span>🍓</span></div>
+    </section>
+
+    <section class="events section-pad" id="evenements">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow__dot"></span> LES JOLIS MOMENTS</p><h2>On fête ça <em>ensemble ?</em></h2></div>
+        <p>Une fête en vue ? Parlons de vos envies et<br>préparons une offre rien que pour vous.</p>
+      </div>
+      <div class="gallery-grid" aria-label="Galerie d'inspiration, photos à remplacer par celles de la boutique">
+        <figure><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Coupe glacée colorée à partager" loading="lazy"><figcaption>Une pause tout en douceur</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Milk-shake frais pour un moment gourmand" loading="lazy"><figcaption>Un petit plaisir bien frais</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Dessert glacé généreusement garni" loading="lazy"><figcaption>Les bons moments se partagent</figcaption></figure>
+      </div>
+      <p class="gallery-note">Galerie d’inspiration : à remplacer par les photos réelles de GLACIER ASSIA.</p>
+      <div class="event-grid">
+        <article class="event-card event-card--birthday"><span class="event-card__emoji" aria-hidden="true">🎂</span><div><h3>Anniversaires</h3><p>Une touche givrée pour un jour inoubliable.</p></div><span class="event-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="event-card event-card--party"><span class="event-card__emoji" aria-hidden="true">🎉</span><div><h3>Fêtes & célébrations</h3><p>De la douceur pour vos grands moments.</p></div><span class="event-card__arrow" aria-hidden="true">↗</span></article>
+        <article class="event-card event-card--group"><span class="event-card__emoji" aria-hidden="true">🍨</span><div><h3>Petits et grands groupes</h3><p>Une formule à imaginer selon vos envies.</p></div><span class="event-card__arrow" aria-hidden="true">↗</span></article>
+      </div>
+      <div class="center-action"><a class="button button--pink" href="#contact">Demander un devis <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="visit section-pad" id="contact">
+      <div class="visit__copy">
+        <p class="eyebrow"><span class="eyebrow__dot"></span> VOTRE PROCHAINE PAUSE</p>
+        <h2>Un petit creux ?<br>On vous <em>attend.</em></h2>
+        <p class="visit__intro">Retrouvez-nous à Abidjan pour une pause douce et fraîche.</p>
+        <div class="contact-list">
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">⌖</span><div><b>Notre adresse</b><span>Adresse exacte à confirmer, Abidjan</span></div></div>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">◷</span><div><b>Nos horaires</b><span>Jours et horaires à confirmer</span></div></div>
+          <div class="contact-item"><span class="contact-icon" aria-hidden="true">☎</span><div><b>Un petit mot ?</b><span>Téléphone à confirmer</span></div></div>
+        </div>
+        <div class="visit__actions">
+          <a class="button button--pink contact-action" data-contact="phone" href="#contact">Appeler <span aria-hidden="true">↗</span></a>
+          <a class="button button--outline contact-action" data-contact="whatsapp" href="#contact">Écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="visit__right">
+        <div class="map-card">
+          <div class="map-card__pattern" aria-hidden="true"></div>
+          <div class="map-pin" aria-hidden="true"><span>♡</span></div>
+          <div class="map-card__label"><span class="map-card__marker" aria-hidden="true">⌖</span><div><b>GLACIER ASSIA</b><small>ABIDJAN · ADRESSE À CONFIRMER</small></div></div>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=GLACIER+ASSIA+Abidjan" target="_blank" rel="noopener noreferrer">Préparer mon itinéraire <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-heading"><h3>Un message tout doux</h3><span aria-hidden="true">✳</span></div>
+          <p>Une question ou une fête à préparer ? Laissez-nous un petit mot.</p>
+          <label for="visitor-name">Votre prénom</label>
+          <input id="visitor-name" name="name" type="text" autocomplete="given-name" placeholder="Ex. Aïcha" required>
+          <label for="visitor-email">Votre adresse e-mail</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required>
+          <label for="visitor-message">Votre message</label>
+          <textarea id="visitor-message" name="message" rows="3" placeholder="Dites-nous tout…" required></textarea>
+          <div class="honeypot" aria-hidden="true"><label for="website">Ne pas remplir</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="button button--pink form-submit" type="submit">Envoyer mon message <span aria-hidden="true">↗</span></button>
+          <p class="form-notice" id="form-notice" role="status">Formulaire de démonstration : le traitement des messages devra être configuré avant la mise en ligne.</p>
+          <p class="privacy-note">Les informations saisies sont destinées à répondre à votre demande. Le traitement et les modalités de confidentialité restent à configurer avant publication.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand brand--footer" href="#accueil" aria-label="GLACIER ASSIA, retour en haut">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span class="brand__name">GLACIER <b>ASSIA</b><small>DOUCEURS GIVRÉES</small></span>
+      </a>
+      <p>Un peu de douceur,<br>beaucoup de bonheur.</p>
+      <div class="footer-social"><span>RETROUVONS-NOUS</span><a href="#contact" aria-label="Instagram, lien à configurer">ig</a><a href="#contact" aria-label="Facebook, lien à configurer">f</a><a href="#contact" aria-label="TikTok, lien à configurer">♪</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year">2026</span> GLACIER ASSIA · ABIDJAN</span><div><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a></div><a href="#accueil" class="back-top">Retour en haut ↑</a></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
